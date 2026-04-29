@@ -1,0 +1,23 @@
+{
+  "name": "bird_migration",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cgj29/bird_migration.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/cgj29/bird_migration/issues"
+  },
+  "homepage": "https://github.com/cgj29/bird_migration#readme",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "private": true
+}
